@@ -1,45 +1,28 @@
 import express from "express";
 
+import {
+    getAllUsers,
+    getUserById,
+    createUser,
+    updateUser,
+    deleteUser
+} from "../controllers/userController.js";
+
 const router =express.Router();
 
 // GET all users
-router.get("/", (req, res) => {
-    res.status(200).json({
-        success: true,
-        message: "Get all users"
-    });
-});
+router.get("/",getAllUsers);
 
 // GET user by ID
-router.get("/:id", (req, res) => {
-    res.status(200).json({
-        success: true,
-        message: `Get user with ID ${req.params.id}`
-    });
-});
+router.get("/:id",getUserById);
 
 // CREATE user
-router.post("/", (req, res) => {
-    res.status(201).json({
-        success: true,
-        message: "Create user"
-    });
-});
+router.post("/", createUser);
 
 // UPDATE user
-router.put("/:id", (req, res) => {
-    res.status(200).json({
-        success: true,
-        message: `Update user with ID ${req.params.id}`
-    });
-});
+router.put("/:id",updateUser);
 
 // DELETE user
-router.delete("/:id", (req, res) => {
-    res.status(200).json({
-        success: true,
-        message: `Delete user with ID ${req.params.id}`
-    });
-});
+router.delete("/:id",deleteUser);
 
 export default router;
