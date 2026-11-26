@@ -8,6 +8,8 @@ import {
     deleteUser
 } from "../controllers/userController.js";
 
+import { validateCreateUser, validateUpdateUser } from "../middlewares/userValidaton.js";
+
 const router =express.Router();
 
 // GET all users
@@ -17,10 +19,10 @@ router.get("/",getAllUsers);
 router.get("/:id",getUserById);
 
 // CREATE user
-router.post("/", createUser);
+router.post("/", validateCreateUser,createUser,);
 
 // UPDATE user
-router.put("/:id",updateUser);
+router.put("/:id",validateUpdateUser,updateUser,);
 
 // DELETE user
 router.delete("/:id",deleteUser);

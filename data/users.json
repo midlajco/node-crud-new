@@ -8,12 +8,12 @@
     "updatedAt": "2026-11-26T10:00:00.000Z"
   },
   {
-    "id": "b4c4e081-6c74-46e7-adcc-f5db66542fec",
-    "name": "Sarah Wilson",
+    "id": "1",
+    "name": "John Updated",
     "email": "sarah@gmail.com",
     "age": 23,
     "createdAt": "2026-11-26T10:56:13.269Z",
-    "updatedAt": "2026-11-26T10:56:13.269Z"
+    "updatedAt": "2026-11-26T14:00:03.350Z"
   },
   {
     "id": "e1a128d6-301b-441a-99ce-20a7034c9258",
