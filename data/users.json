@@ -6,5 +6,26 @@
     "age": 25,
     "createdAt": "2026-11-26T10:00:00.000Z",
     "updatedAt": "2026-11-26T10:00:00.000Z"
+  },
+  {
+    "id": "b4c4e081-6c74-46e7-adcc-f5db66542fec",
+    "name": "Sarah Wilson",
+    "email": "sarah@gmail.com",
+    "age": 23,
+    "createdAt": "2026-11-26T10:56:13.269Z",
+    "updatedAt": "2026-11-26T10:56:13.269Z"
+  },
+  {
+    "id": "e1a128d6-301b-441a-99ce-20a7034c9258",
+    "email": "test@gmail.com",
+    "createdAt": "2026-11-26T10:56:42.155Z",
+    "updatedAt": "2026-11-26T10:56:42.155Z"
+  },
+  {
+    "id": "56a4031c-d6ca-4163-8ed6-89eeb69ebc93",
+    "name": "midlaj Updated",
+    "age": 30,
+    "createdAt": "2026-11-26T13:35:32.870Z",
+    "updatedAt": "2026-11-26T13:36:37.714Z"
   }
 ]

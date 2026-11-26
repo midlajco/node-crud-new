@@ -8,18 +8,18 @@ import {
 
 
 
-export const getAllUsers = (req, res) => {
-    const result = getAllUsersService();
+export const getAllUsers = async (req, res) => {
+    const result =  await  getAllUsersService();
     res.status(200).json({
         success: true,
         data: result
     });
 };
 
-export const getUserById = (req, res) => {
+export const getUserById = async  (req, res) => {
     const { id } = req.params;
 
-    const result = getUserByIdService(id);
+    const result =  await getUserByIdService(id);
 
     res.status(200).json({
         success: true,

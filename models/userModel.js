@@ -2,7 +2,7 @@ import fs from "fs/promises";
 import path from "path"
 import { randomUUID } from "node:crypto";
 
-const filepath =path.join(import.meta.dirname,"../users.json")
+const filepath =path.join(import.meta.dirname,"../data/users.json")
 
 // Read all users
 export const getAllUsers = async () => {
@@ -31,7 +31,7 @@ export const createUser = async (userData) => {
     const users = await getAllUsers();
 
     const newUser = {
-        id: crypto.randomUUID(),
+        id: randomUUID(),
         ...userData,
         createdAt: new Date().toISOString(),
         updatedAt: new Date().toISOString()
