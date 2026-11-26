@@ -27,10 +27,10 @@ export const getUserById = async  (req, res) => {
     });
 };
 
-export const createUser = (req, res) => {
+export const createUser = async  (req, res) => {
     const userData = req.body;
 
-    const result = createUserService(userData);
+    const result = await createUserService(userData);
 
     res.status(201).json({
         success: true,
@@ -38,11 +38,11 @@ export const createUser = (req, res) => {
     });
 };
 
-export const updateUser = (req, res) => {
+export const updateUser = async (req, res) => {
     const { id } = req.params;
     const userData = req.body;
 
-    const result = updateUserService(id, userData);
+    const result = await updateUserService(id, userData);
 
     res.status(200).json({
         success: true,
@@ -50,10 +50,10 @@ export const updateUser = (req, res) => {
     });
 };
 
-export const deleteUser = (req, res) => {
+export const deleteUser = async (req, res) => {
     const { id } = req.params;
 
-    const result = deleteUserService(id);
+    const result =  await deleteUserService(id);
 
     res.status(200).json({
         success: true,
