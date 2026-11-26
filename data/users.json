@@ -1,0 +1,10 @@
+[
+  {
+    "id": "unique-user-id",
+    "name": "John",
+    "email": "john@gmail.com",
+    "age": 25,
+    "createdAt": "2026-11-26T10:00:00.000Z",
+    "updatedAt": "2026-11-26T10:00:00.000Z"
+  }
+]
