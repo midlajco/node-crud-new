@@ -5,6 +5,9 @@ import rateLimit from "express-rate-limit";
 import helmet from "helmet";
 import morgan from "morgan";
 
+import { errorHandler } from "./middlewares/errorHandler.js";
+import { notFound } from "./middlewares/notFound.js";
+
 import userRoutes from  "./routes/userRoutes.js"
 
 
@@ -29,6 +32,8 @@ app.use(express.json());
 
 
 app.use("/api/users", userRoutes);
+app.use(notFound)
+app.use(errorHandler);
 
 // Start server
 
@@ -37,5 +42,5 @@ const PORT = process.env.PORT;
     throw new Error("PORT is missing from environment variables");
 }
 app.listen(PORT, () => {
-    console.log("Server running on port 5000");
+    console.log("Server running on port ",PORT);
 });

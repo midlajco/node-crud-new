@@ -13,7 +13,7 @@
     "email": "sarah@gmail.com",
     "age": 23,
     "createdAt": "2026-11-26T10:56:13.269Z",
-    "updatedAt": "2026-11-26T14:00:03.350Z"
+    "updatedAt": "2026-11-27T05:14:47.463Z"
   },
   {
     "id": "e1a128d6-301b-441a-99ce-20a7034c9258",
@@ -27,5 +27,13 @@
     "age": 30,
     "createdAt": "2026-11-26T13:35:32.870Z",
     "updatedAt": "2026-11-26T13:36:37.714Z"
+  },
+  {
+    "id": "fd0e7760-84cf-405a-9e1d-19097917e982",
+    "name": "John",
+    "email": "an-existing-email@example.com",
+    "age": 25,
+    "createdAt": "2026-11-27T05:15:52.314Z",
+    "updatedAt": "2026-11-27T05:15:52.314Z"
   }
 ]

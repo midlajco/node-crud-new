@@ -1,5 +1,6 @@
 
 import * as userModel from "../models/userModel.js";
+import { createError } from "../utils/createError.js";
 
 // Get all users
 export const getAllUsersService = async () => {
@@ -11,7 +12,7 @@ export const getUserByIdService = async (id) => {
     const user = await userModel.getUserById(id);
 
     if (!user) {
-        throw new Error("User not found");
+        throw createError("User not found", 404);
     }
 
     return user;
@@ -26,7 +27,7 @@ export const createUserService = async (userData) => {
     );
 
     if (existingUser) {
-        throw new Error("Email already exists");
+        throw createError("Email already exists", 409);
     }
 
     return await userModel.createUser(userData);
@@ -37,7 +38,7 @@ export const updateUserService = async (id, userData) => {
     const existingUser = await userModel.getUserById(id);
 
     if (!existingUser) {
-        throw new Error("User not found");
+        throw createError("User not found", 404);
     }
 
     if (userData.email) {
@@ -48,7 +49,7 @@ export const updateUserService = async (id, userData) => {
         );
 
         if (duplicateEmail) {
-            throw new Error("Email already exists");
+            throw createError("Email already exists", 409);
         }
     }
 
@@ -60,7 +61,7 @@ export const deleteUserService = async (id) => {
     const deletedUser = await userModel.deleteUser(id);
 
     if (!deletedUser) {
-        throw new Error("User not found");
+        throw createError("User not found", 404);
     }
 
     return deletedUser;

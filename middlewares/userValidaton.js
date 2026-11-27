@@ -28,9 +28,9 @@ const allowedFields = ["name", "email", "age"];
 
 
 const checkAllowedFields = (req, res, next) => {
-  const invalidFields = Object.keys(req.body).filter(
-    (field) => !allowedFields.includes(field),
-  );
+  const invalidFields = Object.keys(req.body || {}).filter(
+    (field) => !allowedFields.includes(field)
+);
 
   if (invalidFields.length > 0) {
     return res.status(400).json({
